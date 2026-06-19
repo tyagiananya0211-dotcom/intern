@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#419890;
+}
+
+header{
+    background:#9e85b0;
+   color:rgb(25, 21, 21);
+    padding:15px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:rgb(159, 94, 94);
+    text-decoration:none;
+    list-style-image: url("https://liftapp.ai/_next/static/media/howItWorks.dc7ecd6b.webp");
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:#007bff;
+    color:white;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:rgb(109, 90, 90);
+    color:#007bff;
+    cursor:pointer;
+}
+
+section{
+    padding:50px;
+}
+
+.project-card{
+    background:rgb(180, 24, 24);
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea{
+    margin:10px 0;
+    padding:10px;
+}
+
+form button{
+    padding:10px;
+    background:#007bff;
+    color:white;
+    border:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#333;
+    color:white;
+}
